@@ -149,3 +149,310 @@ html, body, body *, body *::before, body *::after {
 .architecture-map h2{font-size:18px;color:#17395e;margin:0 0 7px}.architecture-map .map-note{font-size:12px;color:#687b91;margin:0 0 18px;line-height:1.6}
 .arch-lanes{display:grid;gap:10px}.arch-lane{display:grid;grid-template-columns:145px 1fr;gap:12px;align-items:stretch}.arch-lane-label{display:flex;align-items:center;font-size:10px;font-weight:900;letter-spacing:.7px;color:#315477;text-transform:uppercase}.arch-lane-nodes{display:flex;align-items:stretch;gap:8px;flex-wrap:wrap}.arch-node{flex:1 1 130px;min-width:0;padding:12px 13px;background:#fff;border:1px solid #d9e5f2;border-radius:9px}.arch-node b{display:block;font-size:12px;color:#193c60;line-height:1.35}.arch-node small{display:block;font-size:10px;color:#718198;line-height:1.45;margin-top:4px}.arch-node.primary-node{border-color:#8db9e8;background:#fafdff}.arch-node.output-node{border-color:#a8cfbd;background:#fbfefc}.arch-lane-arrow{align-self:center;color:#3980c6;font-weight:900;font-size:16px}.arch-crosscut{margin-top:12px;padding:11px 13px;background:#eaf2fb;border-radius:8px;color:#315477;font-size:11px;line-height:1.6}.decision-section{margin-top:34px}.decision-section h2{font-size:22px;color:#142b49;margin:0 0 8px}.decision-intro{font-size:13px;color:#64758b;line-height:1.7;margin:0 0 15px}.decision-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.decision-card{padding:16px;border:1px solid #e0e9f3;border-radius:11px;background:#fff}.decision-card h3{font-size:14px;color:#1c4269;margin:0 0 7px}.decision-card p{font-size:13px;line-height:1.7;color:#586c83;margin:0}.decision-card p+p{margin-top:7px}.decision-card strong{color:#294e73}
 @media(max-width:650px){.arch-lane{grid-template-columns:1fr;gap:5px}.arch-lane-label{padding-left:2px}.decision-grid{grid-template-columns:1fr}.architecture-map{padding:16px}}
+/* =================================
+   TECHNICAL EXPERTISE SECTION
+================================= */
+
+.expertise-section {
+  padding: 90px 24px;
+  background: #f6f8fc;
+  font-family: 'Nunito Sans', sans-serif;
+  color: #14213d;
+}
+
+.expertise-container {
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+/* Section Heading */
+
+.expertise-heading {
+  margin-bottom: 36px;
+}
+
+.section-eyebrow {
+  color: #1769c2;
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  margin-bottom: 12px;
+}
+
+.expertise-heading h2 {
+  font-size: clamp(30px, 4vw, 48px);
+  font-weight: 800;
+  letter-spacing: -1.5px;
+  margin: 0 0 12px;
+  color: #14213d;
+}
+
+.section-description {
+  color: #667085;
+  font-size: 17px;
+  line-height: 1.7;
+  margin: 0;
+  max-width: 850px;
+}
+
+/* Main Grid */
+
+.expertise-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  align-items: stretch;
+}
+
+/* Cards */
+
+.expertise-card {
+  background: #ffffff;
+  border: 1px solid #e1e7ef;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 8px 28px rgba(20, 33, 61, 0.05);
+  transition: transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.expertise-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 16px 36px rgba(20, 33, 61, 0.10);
+}
+
+/* Card Headers */
+
+.card-header {
+  padding: 30px 32px 26px;
+}
+
+.architecture-header {
+  background: linear-gradient(120deg,
+      #edf4ff,
+      #f8fbff);
+}
+
+.technology-header {
+  background: linear-gradient(120deg,
+      #eafaf4,
+      #f8fdfb);
+}
+
+.card-label {
+  margin-bottom: 16px;
+}
+
+.card-number {
+  display: inline-block;
+  padding: 8px 14px;
+  border-radius: 30px;
+  background: #dceaff;
+  color: #1457b5;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.technology-header .card-number {
+  background: #d8f5e9;
+  color: #087b55;
+}
+
+.card-header h3 {
+  font-size: 25px;
+  font-weight: 800;
+  margin: 0 0 8px;
+  color: #14213d;
+}
+
+.card-header p {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #667085;
+  margin: 0;
+}
+
+/* Expertise List */
+
+.expertise-list {
+  padding: 12px 32px 20px;
+}
+
+.expertise-item {
+  display: grid;
+  grid-template-columns: 48px minmax(0, 1fr);
+  gap: 16px;
+  align-items: start;
+  padding: 20px 0;
+  border-bottom: 1px solid #edf0f4;
+}
+
+.expertise-item:last-child {
+  border-bottom: none;
+}
+
+.item-icon {
+  width: 46px;
+  height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 13px;
+  background: #edf4ff;
+  color: #1769c2;
+  font-size: 23px;
+  font-weight: 700;
+}
+
+.technology-card .item-icon {
+  background: #e9f8f1;
+  color: #07966a;
+}
+
+.expertise-item h4 {
+  color: #14213d;
+  font-size: 16px;
+  font-weight: 800;
+  margin: 0 0 6px;
+}
+
+.expertise-item p {
+  color: #667085;
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+/* =================================
+   TABLET RESPONSIVENESS
+================================= */
+
+@media (max-width: 1000px) {
+
+  .expertise-section {
+    padding: 70px 22px;
+  }
+
+  .expertise-grid {
+    gap: 18px;
+  }
+
+  .card-header {
+    padding: 25px 22px;
+  }
+
+  .expertise-list {
+    padding: 10px 22px 18px;
+  }
+
+  .expertise-item {
+    grid-template-columns: 40px minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .item-icon {
+    width: 40px;
+    height: 40px;
+  }
+
+  .card-header h3 {
+    font-size: 21px;
+  }
+
+  .expertise-item h4 {
+    font-size: 15px;
+  }
+
+  .expertise-item p {
+    font-size: 13px;
+  }
+}
+
+
+/* =================================
+   MOBILE RESPONSIVENESS
+================================= */
+
+@media (max-width: 700px) {
+
+  .expertise-section {
+    padding: 55px 16px;
+  }
+
+  .expertise-heading {
+    margin-bottom: 26px;
+  }
+
+  .expertise-heading h2 {
+    font-size: 32px;
+    line-height: 1.2;
+  }
+
+  .section-description {
+    font-size: 15px;
+  }
+
+  .expertise-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .expertise-card {
+    border-radius: 16px;
+  }
+
+  .card-header {
+    padding: 24px 20px;
+  }
+
+  .card-header h3 {
+    font-size: 21px;
+  }
+
+  .expertise-list {
+    padding: 8px 20px 16px;
+  }
+
+  .expertise-item {
+    grid-template-columns: 40px minmax(0, 1fr);
+    gap: 12px;
+    padding: 17px 0;
+  }
+
+  .item-icon {
+    width: 40px;
+    height: 40px;
+    font-size: 20px;
+  }
+
+  .expertise-item h4 {
+    font-size: 15px;
+  }
+
+  .expertise-item p {
+    font-size: 13px;
+    line-height: 1.7;
+  }
+}
+
+
+/* SMALL MOBILE */
+
+@media (max-width: 380px) {
+
+  .expertise-section {
+    padding: 45px 12px;
+  }
+
+  .expertise-heading h2 {
+    font-size: 28px;
+  }
+
+  .card-header,
+  .expertise-list {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+}
